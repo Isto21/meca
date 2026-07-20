@@ -14,7 +14,7 @@ export function Toolkit() {
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 py-16 sm:py-20 lg:grid-cols-2 lg:gap-14">
         {/* Foto del kit de herramientas */}
         <Reveal as="div" delay={60} className="order-last lg:order-first">
-          <div className="overflow-hidden rounded-3xl border border-border shadow-lg">
+          <div className="overflow-hidden ">
             <Image
               src="/images/kit-herramientas.png"
               alt="Kit profesional de herramientas de un mecánico automotriz a domicilio en Pinar del Río"

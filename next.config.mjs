@@ -10,7 +10,7 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  basePath: process.env.NODE_ENV === "production" ? `/${repoName}` : "",
+  // basePath: process.env.NODE_ENV === "production" ? `/${repoName}` : "",
   assetPrefix: process.env.NODE_ENV === "production" ? `/${repoName}/` : "",
 }
 
