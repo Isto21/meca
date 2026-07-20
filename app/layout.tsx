@@ -3,7 +3,7 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 export const metadata: Metadata = {
   verification: { google: 'bX90zsH_LQMIlVOZm4mF_gFb_-ru1t1DCjWotqbXj_g' },
-  metadataBase: new URL('https://mecanico-a-domicilio-pinar.vercel.app'),
+  metadataBase: new URL('https://meca-five.vercel.app/'),
   title:
     'Mecánico Automotriz a Domicilio en Pinar del Río, Cuba - Servicio Rápido y Profesional',
   description:
