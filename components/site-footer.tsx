@@ -1,5 +1,5 @@
-import { MessageCircle, MapPin, Clock } from "lucide-react"
-import { whatsappLink, WHATSAPP_NUMBER } from "@/lib/site"
+import { WHATSAPP_NUMBER, whatsappLink } from "@/lib/site"
+import { Clock, MapPin, MessageCircle } from "lucide-react"
 
 const displayNumber = `+${WHATSAPP_NUMBER}`
 
@@ -36,7 +36,7 @@ export function SiteFooter() {
             </li>
             <li className="inline-flex items-center gap-2 text-muted-foreground">
               <MapPin className="size-4" aria-hidden="true" />
-              Servicio a domicilio en toda Pinar del Río, Cuba
+              Servicio a domicilio en todo Pinar del Río, Cuba
             </li>
           </ul>
         </div>
