@@ -17,6 +17,15 @@ export function Hero() {
       <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-5 pb-16 pt-14 sm:pb-20 sm:pt-20 lg:grid-cols-2 lg:gap-12">
         {/* Texto */}
         <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
+          <Image
+            src="/apple-icon.png"
+            alt="Logo Mecánico Automotriz a Domicilio Pinar del Río"
+            width={72}
+            height={72}
+            priority
+            className="mb-5 size-16 rounded-2xl border border-white/20 shadow-lg sm:size-[72px]"
+          />
+
           <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-xs font-medium backdrop-blur-sm sm:text-sm">
             <Wrench className="size-4" aria-hidden="true" />
             Mecánico automotriz a domicilio en Pinar del Río

@@ -55,20 +55,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   icons: {
-    icon: [
-      {
-        url: '/apple-icon.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/apple-icon.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/apple-icon.png',
-        type: 'image/svg+xml',
-      },
-    ],
+    icon: '/apple-icon.png',
     apple: '/apple-icon.png',
   },
 }
