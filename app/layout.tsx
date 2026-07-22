@@ -54,10 +54,6 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
-  icons: {
-    icon: '/apple-icon.png',
-    apple: '/apple-icon.png',
-  },
 }
 
 export const viewport: Viewport = {
@@ -76,6 +72,7 @@ export default function RootLayout({
     '@context': 'https://schema.org',
     '@type': 'AutoRepair',
     name: 'Mecánico Automotriz a Domicilio Pinar del Río',
+    logo: 'https://meca-five.vercel.app/icon.png',
     description:
       'Reparación de carros a domicilio en Pinar del Río, Cuba. Mecánico especializado en reparación con diagnóstico preciso y servicio rápido y profesional.',
     areaServed: {
